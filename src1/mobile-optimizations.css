@@ -1,0 +1,235 @@
+/* Mobile-first responsive optimizations for Poker Room Player Portal */
+
+/* Global responsive settings */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+/* Prevent horizontal scrolling on all devices */
+.container, .w-full, .max-w-full {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Mobile-optimized styling */
+@media (max-width: 640px) {
+  /* Prevent any horizontal overflow */
+  * {
+    max-width: 100vw !important;
+    overflow-x: hidden;
+  }
+
+  /* Ensure proper container sizing */
+  .min-h-screen {
+    width: 100vw;
+    max-width: 100vw;
+    overflow-x: hidden;
+    padding: 0.75rem;
+  }
+
+  /* Enhanced mobile dashboard padding */
+  .dashboard-container {
+    padding: 0.75rem !important;
+    margin: 0 !important;
+  }
+
+  /* Mobile header optimization */
+  .dashboard-header {
+    padding: 0.75rem 0 !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .dashboard-header h1 {
+    font-size: 1.25rem !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  .dashboard-header p {
+    font-size: 0.875rem !important;
+    line-height: 1.25 !important;
+  }
+
+  /* Enhanced tab navigation */
+  [data-tabs-list] {
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    max-width: 100%;
+    padding: 0.25rem !important;
+    gap: 0.25rem !important;
+  }
+
+  /* Enhanced tab button spacing */
+  [role="tab"] {
+    font-size: 0.75rem !important;
+    padding: 0.75rem 0.5rem !important;
+    text-align: center;
+    word-wrap: break-word;
+    hyphens: auto;
+    min-height: 44px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 0.5rem !important;
+  }
+
+  /* Enhanced card spacing */
+  .card {
+    margin-bottom: 1rem !important;
+    padding: 0 !important;
+  }
+
+  .card-header {
+    padding: 1rem 0.75rem 0.5rem 0.75rem !important;
+  }
+
+  .card-content {
+    padding: 0.5rem 0.75rem 1rem 0.75rem !important;
+  }
+
+  .card-title {
+    font-size: 1.125rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* Enhanced button spacing */
+  button {
+    min-height: 44px;
+    touch-action: manipulation;
+    word-wrap: break-word;
+    padding: 0.75rem 1rem !important;
+    margin: 0.25rem 0 !important;
+  }
+
+  /* Enhanced spacing between sections */
+  .space-y-3 > * + * {
+    margin-top: 0.75rem !important;
+  }
+
+  .space-y-4 > * + * {
+    margin-top: 1rem !important;
+  }
+
+  .space-y-6 > * + * {
+    margin-top: 1.25rem !important;
+  }
+
+  /* Enhanced form element spacing */
+  .form-group {
+    margin-bottom: 1rem !important;
+  }
+
+  /* Enhanced grid spacing */
+  .grid {
+    grid-template-columns: 1fr !important;
+    width: 100%;
+    max-width: 100%;
+    gap: 0.75rem !important;
+  }
+
+  /* Enhanced balance display */
+  .balance-card {
+    padding: 1.25rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  /* Enhanced table view */
+  .table-card {
+    padding: 1rem !important;
+    margin-bottom: 0.75rem !important;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  /* Enhanced notification areas */
+  .notification-banner {
+    padding: 0.75rem 1rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  /* Enhanced input spacing */
+  input, select, textarea {
+    font-size: 16px; /* Prevents zoom on iOS */
+    min-height: 44px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.75rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  /* Enhanced text readability */
+  body {
+    font-size: 14px;
+    line-height: 1.5;
+    width: 100vw;
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+
+  /* Enhanced touch targets */
+  a, button, [role="button"] {
+    min-height: 44px;
+    word-wrap: break-word;
+    padding: 0.75rem 1rem !important;
+  }
+
+  /* Enhanced scrolling areas */
+  .overflow-auto {
+    -webkit-overflow-scrolling: touch;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 0.5rem !important;
+  }
+
+  /* Enhanced text overflow */
+  .truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 100%;
+  }
+
+  /* Enhanced dialog spacing */
+  .dialog-content {
+    padding: 1rem !important;
+    margin: 0.75rem !important;
+  }
+
+  /* Enhanced list spacing */
+  .list-item {
+    padding: 0.75rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+}
+
+/* Landscape mobile optimizations */
+@media (max-width: 768px) and (orientation: landscape) {
+  /* Reduce header height in landscape */
+  .dashboard-header {
+    padding: 0.5rem;
+  }
+}
+
+/* iPhone specific optimizations */
+@supports (-webkit-appearance: none) {
+  /* iOS Safari specific styles */
+  input[type="text"], 
+  input[type="email"], 
+  input[type="password"],
+  select,
+  textarea {
+    -webkit-appearance: none;
+    border-radius: 8px;
+  }
+}
